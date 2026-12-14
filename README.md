@@ -21,7 +21,7 @@ automatically, package it, deploy it to a live cluster, and watch over
 it while it runs.
 
 So this repo tells two stories at once:
-1. **A website** — pages, styling, a working contact form, a
+1. **A website** — pages, styling, a contact form with client-side validation, a
    responsive layout.
 2. **A pipeline** — everything that happens *around* that website to
    turn it into something reliably running on a cluster.
@@ -169,10 +169,7 @@ into a live dashboard:
 - How GitOps means "Git is in charge," not a person manually deploying
 - How to monitor something (like Nginx) that doesn't naturally speak
   Prometheus's language, using a sidecar exporter
-- Real debugging: a Kubernetes permission error that needed a specific
-  fix (RBAC), a PowerShell quoting issue that broke a command until I
-  used a patch file instead, and a password reset after a tool's
-  command name changed between versions
+- Real debugging: a Kubernetes permission error that needed a specific fix (RBAC), and a PowerShell quoting issue that broke a command until I used a patch file instead
 - That real engineering sometimes means making a practical trade-off,
   such as treating HTML validation as informational while I fix the
   markup issues
