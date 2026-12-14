@@ -66,7 +66,7 @@ So this repo tells two stories at once:
 
 **Run it the simple way** (just the website, no DevOps needed):
 ```bash
-git clone https://github.com/kabindrashah/-Ismt-website.git
+git clone https://github.com/kabindrashah/college-website-devops.git
 # Open index.html with VS Code's "Live Server" extension
 ```
 
